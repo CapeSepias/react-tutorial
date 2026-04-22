@@ -5,7 +5,7 @@
   "dependencies": {
     "i18next": "20.0.0",
     "i18next-browser-languagedetector": "6.0.1",
-    "i18next-locize-backend": "4.1.9",
+    "i18next-locize-backend": "9.0.2",
     "locize": "2.2.4",
     "locize-lastused": "3.0.11",
     "react": "17.0.1",
